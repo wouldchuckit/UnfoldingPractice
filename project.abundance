@@ -182,8 +182,8 @@
         },
         {
           "name": "diameter",
-          "ioValue": 300,
-          "currentEquation": "300"
+          "ioValue": 40,
+          "currentEquation": "40"
         }
       ]
     },
@@ -257,7 +257,8 @@
         },
         {
           "name": "diameter",
-          "ioValue": 100
+          "ioValue": 50,
+          "currentEquation": "50"
         }
       ]
     }
