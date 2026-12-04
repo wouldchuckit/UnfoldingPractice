@@ -96,6 +96,80 @@
       ]
     },
     {
+      "atomType": "Rotate",
+      "x": 0.3786,
+      "y": 0.5566,
+      "uniqueID": "id-30",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "x-axis degrees",
+          "ioValue": 0
+        },
+        {
+          "name": "y-axis degrees",
+          "ioValue": 30,
+          "currentEquation": "30"
+        },
+        {
+          "name": "z-axis degrees",
+          "ioValue": 0
+        }
+      ]
+    },
+    {
+      "atomType": "Loft",
+      "x": 0.5146,
+      "y": 0.3441,
+      "uniqueID": "id-36",
+      "ioValues": [
+        {
+          "name": "smooth",
+          "ioValue": false
+        },
+        {
+          "name": "Shape 1",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape2",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape3",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape4",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "smooth",
+          "ioValue": false
+        },
+        {
+          "name": "Shape 1",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape2",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape3",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape4",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "closedSelection": 0
+    },
+    {
       "atomType": "RegularPolygon",
       "x": 0.2071,
       "y": 0.2194,
@@ -103,14 +177,73 @@
       "ioValues": [
         {
           "name": "number of sides",
-          "ioValue": 10
+          "ioValue": 10,
+          "currentEquation": "10"
         },
         {
           "name": "diameter",
-          "ioValue": 100,
-          "currentEquation": "100"
+          "ioValue": 300,
+          "currentEquation": "300"
         }
       ]
+    },
+    {
+      "atomType": "Export",
+      "x": 0.6424,
+      "y": 0.7298,
+      "uniqueID": "id-43",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "File Type",
+          "ioValue": "STL",
+          "currentEquation": "STL"
+        },
+        {
+          "name": "Resolution (dpi)",
+          "ioValue": 96
+        },
+        {
+          "name": "STL Tolerance",
+          "ioValue": 0.05
+        },
+        {
+          "name": "Part Name",
+          "ioValue": "UnfoldingPractice",
+          "currentEquation": "UnfoldingPractice"
+        }
+      ],
+      "type": "STL",
+      "resolution": 96,
+      "importIndex": 0,
+      "partName": "UnfoldingPractice"
+    },
+    {
+      "atomType": "GitHubMolecule",
+      "x": 0.7616,
+      "y": 0.2956,
+      "uniqueID": "id-49",
+      "name": "Github Molecule",
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "Output",
+          "x": 0.98,
+          "y": 0.5,
+          "uniqueID": "id-51",
+          "ioValues": [
+            {
+              "name": "number or geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        }
+      ],
+      "allConnectors": [],
+      "fileTypeVersion": 1
     },
     {
       "atomType": "RegularPolygon",
@@ -134,6 +267,36 @@
       "ap2Name": "geometry",
       "ap1ID": "id-12",
       "ap2ID": "id-24"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-18",
+      "ap2ID": "id-30"
+    },
+    {
+      "ap2Name": "Shape 1",
+      "ap1ID": "id-24",
+      "ap2ID": "id-36"
+    },
+    {
+      "ap2Name": "Shape3",
+      "ap1ID": "id-30",
+      "ap2ID": "id-36"
+    },
+    {
+      "ap2Name": "number or geometry",
+      "ap1ID": "id-36",
+      "ap2ID": "id-2"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-36",
+      "ap2ID": "id-43"
+    },
+    {
+      "ap2Name": "Shape2",
+      "ap1ID": "id-4",
+      "ap2ID": "id-36"
     },
     {
       "ap2Name": "geometry",
